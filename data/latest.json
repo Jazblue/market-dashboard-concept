@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-05T17:00:45.409Z",
+  "generatedAtUtc": "2026-12-05T23:01:29.775Z",
   "dataSource": "Twelve Data",
   "timezoneUsedForDailyBars": "Provider daily bars",
   "symbolsIncluded": [
@@ -12,74 +12,74 @@
   "markets": [
     {
       "symbol": "EUR/USD",
-      "price": 1.08285,
-      "previousDayHigh": 1.08568,
-      "previousDayLow": 1.07904,
+      "price": 1.08279,
+      "previousDayHigh": 1.08353,
+      "previousDayLow": 1.08245,
       "bias": "long",
       "contextLine": "Trading inside previous day range",
       "buySetup": {
         "title": "PDL reclaim / PDH break hold",
-        "entry": "Watch live structure around 1.08285",
-        "target": "Move toward 1.08568"
+        "entry": "Watch live structure around 1.08279",
+        "target": "Move toward 1.08353"
       },
       "sellSetup": {
         "title": "Failed hold / rejection short",
-        "entry": "Watch live structure around 1.08285",
-        "target": "Move toward 1.07904"
+        "entry": "Watch live structure around 1.08279",
+        "target": "Move toward 1.08245"
       }
     },
     {
       "symbol": "GBP/USD",
-      "price": 1.29889,
-      "previousDayHigh": 1.30117,
-      "previousDayLow": 1.2919,
+      "price": 1.29886,
+      "previousDayHigh": 1.29977,
+      "previousDayLow": 1.29821,
       "bias": "long",
       "contextLine": "Trading inside previous day range",
       "buySetup": {
         "title": "PDL reclaim / PDH break hold",
-        "entry": "Watch live structure around 1.29889",
-        "target": "Move toward 1.30117"
+        "entry": "Watch live structure around 1.29886",
+        "target": "Move toward 1.29977"
       },
       "sellSetup": {
         "title": "Failed hold / rejection short",
-        "entry": "Watch live structure around 1.29889",
-        "target": "Move toward 1.2919"
+        "entry": "Watch live structure around 1.29886",
+        "target": "Move toward 1.29821"
       }
     },
     {
       "symbol": "AUD/USD",
       "price": 0.65832,
-      "previousDayHigh": 0.66295,
-      "previousDayLow": 0.65544,
+      "previousDayHigh": 0.65863,
+      "previousDayLow": 0.65801,
       "bias": "long",
       "contextLine": "Trading inside previous day range",
       "buySetup": {
         "title": "PDL reclaim / PDH break hold",
         "entry": "Watch live structure around 0.65832",
-        "target": "Move toward 0.66295"
+        "target": "Move toward 0.65863"
       },
       "sellSetup": {
         "title": "Failed hold / rejection short",
         "entry": "Watch live structure around 0.65832",
-        "target": "Move toward 0.65544"
+        "target": "Move toward 0.65801"
       }
     },
     {
       "symbol": "USD/CAD",
-      "price": 1.42322,
-      "previousDayHigh": 1.43038,
-      "previousDayLow": 1.41809,
+      "price": 1.42319,
+      "previousDayHigh": 1.42381,
+      "previousDayLow": 1.42109,
       "bias": "short",
       "contextLine": "Trading inside previous day range",
       "buySetup": {
         "title": "Countertrend reclaim",
-        "entry": "Watch live structure around 1.42322",
-        "target": "Move toward 1.43038"
+        "entry": "Watch live structure around 1.42319",
+        "target": "Move toward 1.42381"
       },
       "sellSetup": {
         "title": "PDH rejection / PDL break hold",
-        "entry": "Watch live structure around 1.42322",
-        "target": "Move toward 1.41809"
+        "entry": "Watch live structure around 1.42319",
+        "target": "Move toward 1.42109"
       }
     }
   ]
