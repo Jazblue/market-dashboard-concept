@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-17T19:38:58.654Z",
+  "generatedAtUtc": "2026-12-17T23:29:44.603Z",
   "dataSource": "Twelve Data",
   "timezoneUsedForDailyBars": "Provider daily bars",
   "symbolsIncluded": [
@@ -12,74 +12,74 @@
   "markets": [
     {
       "symbol": "EUR/USD",
-      "price": 1.07218,
-      "previousDayHigh": 1.07793,
-      "previousDayLow": 1.06622,
-      "bias": "long",
-      "contextLine": "Trading inside previous day range",
-      "buySetup": {
-        "title": "PDL reclaim / PDH break hold",
-        "entry": "Watch live structure around 1.07218",
-        "target": "Move toward 1.07793"
-      },
-      "sellSetup": {
-        "title": "Failed hold / rejection short",
-        "entry": "Watch live structure around 1.07218",
-        "target": "Move toward 1.06622"
-      }
-    },
-    {
-      "symbol": "GBP/USD",
-      "price": 1.27865,
-      "previousDayHigh": 1.2853,
-      "previousDayLow": 1.27293,
-      "bias": "long",
-      "contextLine": "Trading inside previous day range",
-      "buySetup": {
-        "title": "PDL reclaim / PDH break hold",
-        "entry": "Watch live structure around 1.27865",
-        "target": "Move toward 1.2853"
-      },
-      "sellSetup": {
-        "title": "Failed hold / rejection short",
-        "entry": "Watch live structure around 1.27865",
-        "target": "Move toward 1.27293"
-      }
-    },
-    {
-      "symbol": "AUD/USD",
-      "price": 0.6446,
-      "previousDayHigh": 0.64448,
-      "previousDayLow": 0.63755,
+      "price": 1.07286,
+      "previousDayHigh": 1.07275,
+      "previousDayLow": 1.06646,
       "bias": "long",
       "contextLine": "Testing or above PDH",
       "buySetup": {
         "title": "PDL reclaim / PDH break hold",
-        "entry": "Watch live structure around 0.6446",
-        "target": "Move toward 0.64448"
+        "entry": "Watch live structure around 1.07286",
+        "target": "Move toward 1.07275"
       },
       "sellSetup": {
         "title": "Failed hold / rejection short",
-        "entry": "Watch live structure around 0.6446",
-        "target": "Move toward 0.63755"
+        "entry": "Watch live structure around 1.07286",
+        "target": "Move toward 1.06646"
+      }
+    },
+    {
+      "symbol": "GBP/USD",
+      "price": 1.27907,
+      "previousDayHigh": 1.27954,
+      "previousDayLow": 1.27167,
+      "bias": "long",
+      "contextLine": "Trading inside previous day range",
+      "buySetup": {
+        "title": "PDL reclaim / PDH break hold",
+        "entry": "Watch live structure around 1.27907",
+        "target": "Move toward 1.27954"
+      },
+      "sellSetup": {
+        "title": "Failed hold / rejection short",
+        "entry": "Watch live structure around 1.27907",
+        "target": "Move toward 1.27167"
+      }
+    },
+    {
+      "symbol": "AUD/USD",
+      "price": 0.64486,
+      "previousDayHigh": 0.64502,
+      "previousDayLow": 0.63837,
+      "bias": "long",
+      "contextLine": "Trading inside previous day range",
+      "buySetup": {
+        "title": "PDL reclaim / PDH break hold",
+        "entry": "Watch live structure around 0.64486",
+        "target": "Move toward 0.64502"
+      },
+      "sellSetup": {
+        "title": "Failed hold / rejection short",
+        "entry": "Watch live structure around 0.64486",
+        "target": "Move toward 0.63837"
       }
     },
     {
       "symbol": "USD/CAD",
-      "price": 1.44457,
-      "previousDayHigh": 1.44927,
-      "previousDayLow": 1.44036,
+      "price": 1.44378,
+      "previousDayHigh": 1.44855,
+      "previousDayLow": 1.44356,
       "bias": "short",
       "contextLine": "Trading inside previous day range",
       "buySetup": {
         "title": "Countertrend reclaim",
-        "entry": "Watch live structure around 1.44457",
-        "target": "Move toward 1.44927"
+        "entry": "Watch live structure around 1.44378",
+        "target": "Move toward 1.44855"
       },
       "sellSetup": {
         "title": "PDH rejection / PDL break hold",
-        "entry": "Watch live structure around 1.44457",
-        "target": "Move toward 1.44036"
+        "entry": "Watch live structure around 1.44378",
+        "target": "Move toward 1.44356"
       }
     }
   ]
